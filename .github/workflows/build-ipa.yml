@@ -5,6 +5,7 @@
 name: Build BCD-SC IPA (unsigned)
 
 on:
+  workflow_call:
   workflow_dispatch:
   push:
     branches:
@@ -27,6 +28,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: zh-Hans
           submodules: recursive
 
       # ContentView.swift uses glassEffect(.regular, in:), which needs the
