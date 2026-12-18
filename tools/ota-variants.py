@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package BCD and render its private OTA publication."""
+"""Package the BCD-SC app for sideloading."""
 import argparse
 from datetime import datetime, timedelta
 from email.message import EmailMessage
@@ -16,9 +16,9 @@ import subprocess
 from urllib.parse import quote
 
 
-IPA_PREFIX = "BCD"
+IPA_PREFIX = "BCD-SC"
 APP_NAME = "Madeira"
-BUNDLE_ID = "com.thebcd69.bcd"
+BUNDLE_ID = "com.qccy256.bcdsc"
 
 
 def set_signing_id(plist_path, identifier):

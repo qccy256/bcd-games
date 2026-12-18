@@ -14,9 +14,9 @@
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
 	<key>CFBundleDevelopmentRegion</key>
-	<string>en</string>
+	<string>zh-Hans</string>
 	<key>CFBundleDisplayName</key>
-	<string>BCD</string>
+	<string>BCD 中文</string>
 	<key>CFBundleExecutable</key>
 	<string>$(EXECUTABLE_NAME)</string>
 	<key>CFBundleIdentifier</key>
@@ -24,7 +24,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>BCD</string>
+	<string>BCD-SC</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -36,7 +36,7 @@
 			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
-				<string>bcd</string>
+				<string>bcdsc</string>
 			</array>
 		</dict>
 	</array>
@@ -94,7 +94,7 @@
 		<string>_http._tcp</string>
 	</array>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>BCD uses the local network to pair with this device for JIT, without a computer, and, if you turn it on in Settings, to download Steam games from a PC on this network or to send the live log to your own devices on this Wi-Fi.</string>
+	<string>BCD 中文版使用本地网络进行 JIT 配对（无需电脑）；如在设置中启用，也可从同一网络中的电脑下载 Steam 游戏，或向此 Wi-Fi 网络中的其他设备发送实时日志。</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
@@ -105,7 +105,7 @@
 			<array>
 				<dict>
 					<key>UISceneConfigurationName</key>
-					<string>BCD TV</string>
+					<string>BCD 中文版电视输出</string>
 					<key>UISceneDelegateClassName</key>
 					<string>BCDTVSceneDelegate</string>
 				</dict>
@@ -118,7 +118,7 @@
 	<true/>
 	<!-- BCD (2026-10-25): the in-game menu's screenshot is also saved to Photos when the player allows it (add-only access: BCD never reads the library). -->
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>BCD saves the screenshots you take in a game to your photo library. It never reads your photos.</string>
+	<string>BCD 中文版会将你在游戏中截取的屏幕截图保存到照片图库，不会读取你的照片。</string>
 	<key>UILaunchScreen</key>
 	<dict/>
 	<key>UIRequiredDeviceCapabilities</key>

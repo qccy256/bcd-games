@@ -577,7 +577,7 @@ final class JITCoordinator: ObservableObject {
 enum LocalDevVPN {
     static let redownloadHelp = URL(string: "https://support.apple.com/en-us/102417")!
     /// `enable` connects the VPN; `scheme` has LocalDevVPN return to Madeira a second later.
-    static let connect = URL(string: "localdevvpn://enable?scheme=bcd")!
+    static let connect = URL(string: "localdevvpn://enable?scheme=bcdsc")!
 
     static var isInstalled: Bool { UIApplication.shared.canOpenURL(URL(string: "localdevvpn://")!) }
     static var actionTitle: String { isInstalled ? "Connect LocalDevVPN" : "Redownload help" }

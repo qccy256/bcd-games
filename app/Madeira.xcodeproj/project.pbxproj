@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		E5A100000000000000000001 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = E5A100000000000000000002 /* Localizable.strings */; };
 		C0F200000000000000000004 /* BCDThemes.json in Resources */ = {isa = PBXBuildFile; fileRef = C0F100000000000000000004 /* BCDThemes.json */; };
 		C0F200000000000000000003 /* BCDSettingsAppearance.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F100000000000000000003 /* BCDSettingsAppearance.swift */; };
 		C0F200000000000000000002 /* BCDTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F100000000000000000002 /* BCDTheme.swift */; };
@@ -539,6 +540,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		E5A100000000000000000002 /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
 		C0F100000000000000000004 /* BCDThemes.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = BCDThemes.json; sourceTree = "<group>"; };
 		C0F100000000000000000003 /* BCDSettingsAppearance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BCDSettingsAppearance.swift; sourceTree = "<group>"; };
 		C0F100000000000000000002 /* BCDTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BCDTheme.swift; sourceTree = "<group>"; };
@@ -1142,6 +1144,7 @@
 		A4000002 /* Madeira */ = {
 			isa = PBXGroup;
 			children = (
+				E5A100000000000000000002 /* Localizable.strings */,
 				A2000520 /* MadeiraDock.swift */,
 				A2000521 /* MadeiraDockModel.swift */,
 				A2000650 /* DockStartScreen.swift */,
@@ -1787,6 +1790,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E5A100000000000000000001 /* Localizable.strings in Resources */,
 				A1000022 /* nls in Resources */,
 				A10009A1 /* fonts-ja in Resources */,
 				A1000032 /* aarch64-windows in Resources */,
@@ -2339,7 +2343,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.thebcd69.bcd.MemoryHost;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MADEIRA_BUNDLE_IDENTIFIER).MemoryHost";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
@@ -2372,7 +2376,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
-				MADEIRA_BUNDLE_IDENTIFIER = com.thebcd69.bcd;
+				MADEIRA_BUNDLE_IDENTIFIER = com.qccy256.bcdsc;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -2402,7 +2406,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
-				MADEIRA_BUNDLE_IDENTIFIER = com.thebcd69.bcd;
+				MADEIRA_BUNDLE_IDENTIFIER = com.qccy256.bcdsc;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -2532,7 +2536,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.thebcd69.bcd.MemoryHost;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(MADEIRA_BUNDLE_IDENTIFIER).MemoryHost";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
