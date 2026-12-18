@@ -229,7 +229,7 @@ check("if #available(iOS 26.0, *) { return BCDDownloadNotes.background(continues
 
 # ---- 5. links ------------------------------------------------------------------------------
 schemes = [s for t in info.get("CFBundleURLTypes", []) for s in t.get("CFBundleURLSchemes", [])]
-check(schemes == ["bcd"], "the app answers bcd:// links", str(schemes))
+check(set(schemes) == {"bcd", "bcdsc"}, "the app answers classic bcd:// links and the Chinese app bcdsc:// links", str(schemes))
 shortcuts = (APP / "SavesAndShortcuts.swift").read_text()
 check('c.scheme = "bcd"' in block(shortcuts, "static func link(for windowsPath: String) -> String"),
       "Home Screen links are bcd://play links")
