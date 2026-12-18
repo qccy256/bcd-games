@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     # Public fork build: no maintainer secrets or private release access are used.
     permissions:
       contents: read
