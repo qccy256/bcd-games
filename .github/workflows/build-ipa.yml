@@ -6331,9 +6331,20 @@ jobs:
             pool_bss=("GCC_PREPROCESSOR_DEFINITIONS=\$(inherited) BCD_POOL_BSS_MB=${BCD_POOL_BSS_MB}")
             echo "::notice::JIT pool reservation compiled in: BCD_POOL_BSS_MB=${BCD_POOL_BSS_MB} (pool-bss)"
           fi
+          # Scene accessories are an iOS 27 SDK API; @available alone cannot hide
+          # identifiers from older SDKs at compile time.
+          sdk_version="$(xcrun --sdk iphoneos --show-sdk-version)"
+          sdk_major="${sdk_version%%.*}"
+          ios27_sdk=()
+          if [[ "$sdk_major" =~ ^[0-9]+$ ]] && [ "$sdk_major" -ge 27 ]; then
+            ios27_sdk=("SWIFT_ACTIVE_COMPILATION_CONDITIONS=\$(inherited) BCD_HAS_IOS27_SDK")
+            echo "::notice::iOS ${sdk_version} SDK: enabling iOS 27 scene accessories"
+          else
+            echo "::notice::iOS ${sdk_version} SDK: using the iOS 26-compatible scene path"
+          fi
           xcodebuild -project app/Madeira.xcodeproj \
             -scheme Madeira -sdk iphoneos -configuration Debug \
-            CODE_SIGNING_ALLOWED=NO "${pool_bss[@]}" \
+            CODE_SIGNING_ALLOWED=NO "${pool_bss[@]}" "${ios27_sdk[@]}" \
             archive -archivePath build-out/Madeira.xcarchive \
             > "$GITHUB_WORKSPACE/archive.log" 2>&1
           rc=$?
