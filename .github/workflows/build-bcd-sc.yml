@@ -1,0 +1,20 @@
+name: Build BCD-SC IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/build-bcd-sc.yml"
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  build-bcd-sc:
+    uses: qccy256/bcd-games/.github/workflows/build-ipa.yml@zh-Hans
+    permissions:
+      actions: read
+      contents: read
